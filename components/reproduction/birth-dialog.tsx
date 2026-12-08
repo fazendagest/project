@@ -105,7 +105,7 @@ export function BirthDialog({ record, farmId, onSuccess, onClose }: BirthDialogP
             <Label htmlFor="offspring">Número de Filhotes</Label>
             <Input
               id="offspring"
-              type="number"
+              type="number" inputMode="numeric"
               min="1"
               max="20"
               value={offspringCount}

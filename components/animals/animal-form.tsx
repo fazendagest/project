@@ -593,7 +593,7 @@ export function AnimalForm({ farmId, animal, existingPurchase, mode, ifag, defau
               {form.entry_type !== 'compra' && (
                 <div className="space-y-2">
                   <Label htmlFor="weight_arrobas">{form.species === 'suino' ? 'Peso vivo (@)' : 'Peso em @ (peso vivo ÷ 30)'}</Label>
-                  <Input id="weight_arrobas" type="number" step="1" min="0" value={form.weight_arrobas}
+                  <Input id="weight_arrobas" type="number" inputMode="numeric" step="1" min="0" value={form.weight_arrobas}
                     onChange={e => set('weight_arrobas', e.target.value)} />
                   <p className="text-xs text-muted-foreground">{form.species === 'suino' ? 'Peso do porco em pé (quilos divididos por 15).' : 'Arroba do comércio. Se pesou na balança, divida os quilos por 30.'} Só preencha se pesou na balança ou na fita; se não pesou, deixe vazio.</p>
                 </div>
@@ -728,7 +728,7 @@ export function AnimalForm({ farmId, animal, existingPurchase, mode, ifag, defau
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="weight_arrobas_compra">{form.species === 'suino' ? 'Peso vivo (@)' : 'Peso em @ (peso vivo ÷ 30)'}</Label>
-                  <Input id="weight_arrobas_compra" type="number" step="1" min="0"
+                  <Input id="weight_arrobas_compra" type="number" inputMode="numeric" step="1" min="0"
                     value={form.weight_arrobas}
                     onChange={e => set('weight_arrobas', e.target.value)} />
                   <p className="text-xs text-muted-foreground">{form.species === 'suino' ? 'Peso do porco em pé (quilos divididos por 15).' : 'Arroba do comércio. Se pesou na balança, divida os quilos por 30.'} Só preencha se pesou na balança ou na fita; se não pesou, deixe vazio.</p>

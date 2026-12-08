@@ -84,7 +84,7 @@ export default function NovoEventoPage() {
 
   if (done) {
     return (
-      <div className="min-h-screen bg-gray-50 flex flex-col items-center justify-center p-4">
+      <div className="min-h-dvh bg-gray-50 flex flex-col items-center justify-center p-4">
         <div className="bg-white rounded-2xl border p-8 max-w-sm w-full text-center space-y-4">
           <CheckCircle2 className="h-14 w-14 text-green-500 mx-auto" />
           <h1 className="text-xl font-bold text-gray-900">Evento enviado!</h1>
@@ -98,7 +98,7 @@ export default function NovoEventoPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-dvh bg-gray-50">
       <header className="bg-[#166534] text-white">
         <div className="max-w-2xl mx-auto px-4 py-3 flex items-center gap-3">
           <Link href="/" className="flex items-center gap-2">

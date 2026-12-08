@@ -47,7 +47,7 @@ export default async function EventPage({ params }: { params: { id: string } }) 
   const month = format(new Date(event.start_date + 'T00:00:00'), 'MMM', { locale: ptBR }).toUpperCase()
 
   return (
-    <div className="min-h-screen" style={{ background: '#F8F5EB' }}>
+    <div className="min-h-dvh" style={{ background: '#F8F5EB' }}>
       <header className="bg-[#0F4A2D] text-white border-b border-[#0C3B24]">
         <div className="max-w-5xl mx-auto px-4 py-3 flex items-center gap-3">
           <Link href="/" className="flex items-center gap-2.5">

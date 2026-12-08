@@ -114,7 +114,7 @@ export default function OnboardingPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-green-50 to-emerald-100 flex items-center justify-center p-4">
+    <div className="min-h-dvh bg-gradient-to-br from-green-50 to-emerald-100 flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         <div className="flex items-center justify-center gap-3 mb-8">
           <div className="bg-[oklch(0.55_0.15_145)] rounded-xl p-3">
@@ -181,7 +181,7 @@ export default function OnboardingPage() {
                 <Label htmlFor="area_hectares">Área (hectares)</Label>
                 <Input
                   id="area_hectares"
-                  type="number"
+                  type="number" inputMode="decimal"
                   step="0.01"
                   min="0"
                   placeholder="Ex: 120"

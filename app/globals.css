@@ -38,6 +38,23 @@
     @apply border-border;
   }
 
+  /* Piso de celular (08/12/2026; `~/.claude/skills/dev-sistemas/references/ux-ui.md` §14):
+     sem o piscar cinza ao tocar, sem a letra crescer ao virar o celular, toque que vale
+     na hora (sem esperar o toque duplo) e texto de botão que não se seleciona ao segurar
+     o dedo. O texto do conteúdo continua selecionável (o fazendeiro copia número e nome). */
+  html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  a, button, summary, label, [role='button'], [role='tab'], [role='menuitem'] {
+    touch-action: manipulation;
+  }
+  button, [role='button'], [role='tab'] {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
   body {
     @apply bg-background text-foreground;
     font-family: var(--font-sans), system-ui, -apple-system, sans-serif;

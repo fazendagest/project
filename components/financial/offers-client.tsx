@@ -327,7 +327,7 @@ export function OffersClient({ initialOffers, animals, farmId, ifag, today }: {
             {form.payment === 'prazo' && (
               <div className="space-y-2">
                 <Label htmlFor="days">Em quantos dias (opcional)</Label>
-                <Input id="days" type="number" min="1" max="720" step="1" value={form.payment_days} onChange={e => set('payment_days', e.target.value)} />
+                <Input id="days" type="number" inputMode="numeric" min="1" max="720" step="1" value={form.payment_days} onChange={e => set('payment_days', e.target.value)} />
               </div>
             )}
             <div className="space-y-2">

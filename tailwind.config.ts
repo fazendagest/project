@@ -2,6 +2,9 @@ import type { Config } from 'tailwindcss'
 
 const config: Config = {
   darkMode: ['class'],
+  /* Piso de celular (08/12/2026): `hover:` só vale onde há mouse. No toque, o efeito
+     de passar o mouse ficava grudado no botão depois de tocar. */
+  future: { hoverOnlyWhenSupported: true },
   content: [
     './pages/**/*.{js,ts,jsx,tsx,mdx}',
     './components/**/*.{js,ts,jsx,tsx,mdx}',

@@ -186,7 +186,7 @@ export default function RegisterPage() {
 
   if (step === 'done') {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-[oklch(0.22_0.06_155)] to-[oklch(0.32_0.08_155)] p-4">
+      <div className="min-h-dvh flex flex-col items-center justify-center bg-gradient-to-br from-[oklch(0.22_0.06_155)] to-[oklch(0.32_0.08_155)] p-4">
         <div className="w-full max-w-sm">
           <div className="bg-white rounded-2xl shadow-2xl p-6 text-center space-y-5">
             <div className="flex justify-center">
@@ -239,7 +239,7 @@ export default function RegisterPage() {
   const currentStep = step as number
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-[oklch(0.22_0.06_155)] to-[oklch(0.32_0.08_155)] p-4">
+    <div className="min-h-dvh flex flex-col items-center justify-center bg-gradient-to-br from-[oklch(0.22_0.06_155)] to-[oklch(0.32_0.08_155)] p-4">
       <div className="w-full max-w-sm">
         {/* Logo */}
         <div className="flex items-center justify-center gap-2.5 mb-6">

@@ -51,7 +51,7 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-[oklch(0.22_0.06_155)] to-[oklch(0.32_0.08_155)] p-4">
+    <div className="min-h-dvh flex flex-col items-center justify-center bg-gradient-to-br from-[oklch(0.22_0.06_155)] to-[oklch(0.32_0.08_155)] p-4">
       <div className="w-full max-w-sm">
         {/* Logo */}
         <div className="flex flex-col items-center gap-3 mb-8">

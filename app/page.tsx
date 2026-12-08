@@ -100,7 +100,7 @@ export default async function MarketplacePage({
   const showEvents = events && events.length > 0 && (!categoria || categoria === 'eventos')
 
   return (
-    <div className="min-h-screen" style={{ background: '#F8F5EB' }}>
+    <div className="min-h-dvh" style={{ background: '#F8F5EB' }}>
 
       {/* ── Header ── */}
       <header className="bg-[#0F4A2D] text-white sticky top-0 z-40 border-b border-[#0C3B24]">

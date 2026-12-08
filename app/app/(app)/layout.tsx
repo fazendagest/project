@@ -52,7 +52,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   }
 
   return (
-    <div className="flex min-h-screen">
+    <div className="flex min-h-dvh">
       <Sidebar isAdmin={isAdmin && !impersonatedFarmId} milkActive={milkActive} />
       <main className="flex-1 flex flex-col min-w-0 ml-0 md:ml-64">
         {impersonatedFarmName && (

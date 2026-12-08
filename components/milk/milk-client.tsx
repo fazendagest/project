@@ -412,7 +412,7 @@ export function MilkClient({
             </div>
             <div className="space-y-2">
               <Label htmlFor="prod-liters">Total de litros *</Label>
-              <Input id="prod-liters" type="number" min="0" step="1" placeholder="0"
+              <Input id="prod-liters" type="number" inputMode="numeric" min="0" step="1" placeholder="0"
                 value={prodForm.total_liters}
                 onChange={e => setProdForm(p => ({ ...p, total_liters: e.target.value }))} />
             </div>
@@ -460,7 +460,7 @@ export function MilkClient({
             <div className="grid grid-cols-2 gap-3">
               <div className="space-y-2">
                 <Label htmlFor="pay-liters">Volume (litros)</Label>
-                <Input id="pay-liters" type="number" min="0" step="1" placeholder="0"
+                <Input id="pay-liters" type="number" inputMode="numeric" min="0" step="1" placeholder="0"
                   value={payForm.total_liters}
                   onChange={e => setPayForm(p => ({ ...p, total_liters: e.target.value }))} />
               </div>

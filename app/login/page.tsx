@@ -78,6 +78,7 @@ export default function LoginPage() {
                 required
                 className="h-11"
                 autoComplete="email"
+                enterKeyHint="next"
               />
             </div>
 
@@ -93,6 +94,7 @@ export default function LoginPage() {
                   required
                   className="h-11 pr-10"
                   autoComplete="current-password"
+                  enterKeyHint="go"
                 />
                 <button
                   type="button"

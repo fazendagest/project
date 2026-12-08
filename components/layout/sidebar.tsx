@@ -214,7 +214,7 @@ export function Sidebar({ isAdmin = false, milkActive = false }: SidebarProps) {
       {/* Sidebar mobile */}
       <aside
         className={cn(
-          'fixed inset-y-0 left-0 w-72 flex flex-col bg-sidebar text-sidebar-foreground z-50 shadow-xl transition-transform duration-300 md:hidden',
+          'fixed inset-y-0 left-0 w-72 flex flex-col bg-sidebar text-sidebar-foreground z-50 shadow-xl transition-transform duration-300 md:hidden overscroll-contain pb-[env(safe-area-inset-bottom,0px)]',
           open ? 'translate-x-0' : '-translate-x-full'
         )}
       >
